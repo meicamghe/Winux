@@ -1,39 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Build artifacts
-build/
-dist/
-
-# IDE and editor
-.idea/
-.vscode/
-
-# Logs and temporary files
+*.exe
+*.dll
+*.so
+*.dylib
 *.log
-*.tmp
-*.swp
-
-# Local configuration and secrets
 .env
 .env.*
 !.env.example
-*.pem
-*.key
-
-# Winux runtime data
-prefixes/
-wineprefixes/
-runtime-data/
+dist/
+build/
+coverage.out
